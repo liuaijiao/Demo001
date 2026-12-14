@@ -3,6 +3,8 @@ $PBExportComments$Generated MDI Toolbar Configuration
 forward
 global type w_genapp_toolbars from window
 end type
+type cb_2 from commandbutton within w_genapp_toolbars
+end type
 type cb_1 from commandbutton within w_genapp_toolbars
 end type
 type rb_floating from radiobutton within w_genapp_toolbars
@@ -38,6 +40,7 @@ boolean controlmenu = true
 windowtype windowtype = response!
 long backcolor = 79416533
 boolean center = true
+cb_2 cb_2
 cb_1 cb_1
 rb_floating rb_floating
 rb_bottom rb_bottom
@@ -99,6 +102,7 @@ cbx_showtips.Checked = GetApplication ( ).ToolbarTips
 end event
 
 on w_genapp_toolbars.create
+this.cb_2=create cb_2
 this.cb_1=create cb_1
 this.rb_floating=create rb_floating
 this.rb_bottom=create rb_bottom
@@ -110,7 +114,8 @@ this.cb_visible=create cb_visible
 this.cbx_showtips=create cbx_showtips
 this.cbx_showtext=create cbx_showtext
 this.gb_options=create gb_options
-this.Control[]={this.cb_1,&
+this.Control[]={this.cb_2,&
+this.cb_1,&
 this.rb_floating,&
 this.rb_bottom,&
 this.rb_right,&
@@ -124,6 +129,7 @@ this.gb_options}
 end on
 
 on w_genapp_toolbars.destroy
+destroy(this.cb_2)
 destroy(this.cb_1)
 destroy(this.rb_floating)
 destroy(this.rb_bottom)
@@ -137,32 +143,34 @@ destroy(this.cbx_showtext)
 destroy(this.gb_options)
 end on
 
+type cb_2 from commandbutton within w_genapp_toolbars
+integer x = 672
+integer y = 584
+integer width = 402
+integer height = 112
+integer taborder = 50
+integer textsize = -10
+integer weight = 400
+fontcharset fontcharset = ansi!
+fontpitch fontpitch = variable!
+fontfamily fontfamily = swiss!
+string facename = "Tahoma"
+string text = "dev"
+end type
+
 type cb_1 from commandbutton within w_genapp_toolbars
-//<<<<<<< HEAD
 integer x = 731
 integer y = 368
 integer width = 402
 integer height = 112
 integer taborder = 40
 integer textsize = -10
-//=======
-//integer x = 745
-//integer y = 392
-//integer width = 343
-//integer height = 92
-//integer taborder = 40
-//integer textsize = -8
-//>>>>>>> master
 integer weight = 400
 fontcharset fontcharset = ansi!
 fontpitch fontpitch = variable!
 fontfamily fontfamily = swiss!
 string facename = "Tahoma"
-//<<<<<<< HEAD
 string text = "2"
-//=======
-//string text = "1"
-//>>>>>>> master
 end type
 
 type rb_floating from radiobutton within w_genapp_toolbars
