@@ -138,18 +138,31 @@ destroy(this.gb_options)
 end on
 
 type cb_1 from commandbutton within w_genapp_toolbars
+//<<<<<<< HEAD
 integer x = 731
 integer y = 368
 integer width = 402
 integer height = 112
 integer taborder = 40
 integer textsize = -10
+//=======
+//integer x = 745
+//integer y = 392
+//integer width = 343
+//integer height = 92
+//integer taborder = 40
+//integer textsize = -8
+//>>>>>>> master
 integer weight = 400
 fontcharset fontcharset = ansi!
 fontpitch fontpitch = variable!
 fontfamily fontfamily = swiss!
 string facename = "Tahoma"
+//<<<<<<< HEAD
 string text = "2"
+//=======
+//string text = "1"
+//>>>>>>> master
 end type
 
 type rb_floating from radiobutton within w_genapp_toolbars
